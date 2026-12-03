@@ -1,0 +1,6 @@
+{
+  "author": "Uzhva Danila",
+  "language": "C++17",
+  "build": "cmake --build out/default --target alg-lab1",
+  "run": "out/default/alg-lab1.exe"
+}
